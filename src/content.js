@@ -284,7 +284,6 @@ export const standardPageContent = {
     body: `
       <!-- TODO: Confirm this temporary reviewing-process text for AIMC 2027. -->
       <p>AIMC 2027’s program committee is assembled from experts in the AI music research community and listed on the AIMC 2027 website. Paper program committee members will be assigned 2-5 papers to review. Each paper should receive at least 3 reviews. Senior paper program committee members will be assigned additional meta-review duties. Music and Tutorial/Workshop committee members will be assigned 2-4 submissions to review, each submission should receive at least 2 reviews.</p>
-      <p>Paper program committee members will be assigned 3-5 papers to review. Each paper should receive at least 3 reviews. Senior paper program committee members will be assigned additional meta-review duties.</p>
       <p>For each paper, reviewers will be asked to:</p>
       <ul>
         <li>Rate the paper on a scale from 1 ( strong reject) to 5 (strong accept).</li>
